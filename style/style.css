@@ -1,0 +1,21 @@
+.headerStyle{
+    font-size: 0.7rem !important;
+}
+
+.invoiceStyle{
+    font-size: 0.8rem !important;
+}
+
+.tableStyle{
+    font-size: 0.7rem !important;
+}
+
+@media print, screen {
+  .table-bordered {
+    border: 1px solid #000 !important;
+  }
+  .table-bordered td,
+  .table-bordered th {
+    border: 1px solid #000 !important;
+  }
+}
